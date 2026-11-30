@@ -39,7 +39,7 @@
     "href": "trackers/el-nino-2026/index.html",
     "title": "El Niño summer tracker 2026/27",
     "section": "",
-    "text": "Latest data: rain to 20 November 2026 (preliminary from 1 November 2026); temperature to 18 November 2026. Season 2026/27 of the October–April summer rainfall season."
+    "text": "Latest data: rain to 25 November 2026 (preliminary from 1 November 2026); temperature to 24 November 2026. Season 2026/27 of the October–April summer rainfall season."
   },
   {
     "objectID": "trackers/el-nino-2026/index.html#rain",
@@ -88,14 +88,14 @@
     "href": "trackers/el-nino-2026/index.html#update-log",
     "title": "El Niño summer tracker 2026/27",
     "section": "Update log",
-    "text": "Update log\n\n2026-11-20: latest weekly update.\n22 November 2026: hot days now from ECMWF ERA5 instead of NASA POWER (see method); NASA POWER’s latest months ran warm against ERA5, which inflated the counts.\n21 November 2026: rain now from CHIRPS v3 instead of NASA POWER (see method).\n21 November 2026: sites grouped into six climate regions (five summer-rainfall, plus the Western Cape); dam capacity totals corrected (DWS “Total” rows were counted as dams; % full figures were not affected).\n\nContains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use made of the Copernicus information or data it contains."
+    "text": "Update log\n\n2026-11-25: latest weekly update.\n22 November 2026: hot days now from ECMWF ERA5 instead of NASA POWER (see method); NASA POWER’s latest months ran warm against ERA5, which inflated the counts.\n21 November 2026: rain now from CHIRPS v3 instead of NASA POWER (see method).\n21 November 2026: sites grouped into six climate regions (five summer-rainfall, plus the Western Cape); dam capacity totals corrected (DWS “Total” rows were counted as dams; % full figures were not affected).\n\nContains modified Copernicus Climate Change Service information 2026. Neither the European Commission nor ECMWF is responsible for any use made of the Copernicus information or data it contains."
   },
   {
     "objectID": "trackers/sa-temperature/index.html",
     "href": "trackers/sa-temperature/index.html",
     "title": "South Africa’s temperature, day by day",
     "section": "",
-    "text": "Latest data: 18 November 2026."
+    "text": "Latest data: 24 November 2026."
   },
   {
     "objectID": "trackers/sa-temperature/index.html#what-the-data-cant-tell-us",
