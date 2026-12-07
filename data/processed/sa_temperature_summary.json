@@ -1,8 +1,8 @@
 {
   "year": 2026,
-  "as_of": "2026-11-24",
-  "ytd_mean_c": 18.07,
-  "ytd_anomaly_c": 0.69,
+  "as_of": "2026-12-01",
+  "ytd_mean_c": 18.18,
+  "ytd_anomaly_c": 0.71,
   "ytd_rank_warmest": 5,
   "n_years": 46,
   "first_year": 1981,
@@ -15,8 +15,8 @@
   "trend_ci_high": 0.319,
   "trend_r2": 0.35,
   "trend_years": "1981-2025",
-  "year_estimate_c": 18.57,
+  "year_estimate_c": 18.59,
   "warming_periods": "2016-2025 vs 1981-1990",
   "n_points": 1810,
-  "lines": ["2026 so far (to 24 November 2026): 18.1°C on average, +0.7°C vs 1991-2020.", "Rank: 5th warmest of 46 years since 1981 (same dates).", "Warmest full year: 2019 (+1.2°C).", "Trend: +0.23°C a decade (95% CI 0.13 to 0.32), 1981-2025.", "2026 estimate: ~18.6°C for the year.", "Warming: 0.8°C (2016-2025 vs 1981-1990)."]
+  "lines": ["2026 so far (to 1 December 2026): 18.2°C on average, +0.7°C vs 1991-2020.", "Rank: 5th warmest of 46 years since 1981 (same dates).", "Warmest full year: 2019 (+1.2°C).", "Trend: +0.23°C a decade (95% CI 0.13 to 0.32), 1981-2025.", "2026 estimate: ~18.6°C for the year.", "Warming: 0.8°C (2016-2025 vs 1981-1990)."]
 }

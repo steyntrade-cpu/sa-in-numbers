@@ -3,27 +3,27 @@
   "as_of": "2026-11-25",
   "season_day": 56,
   "rain_prelim_from": "2026-11-01",
-  "heat_as_of": "2026-11-24",
-  "heat_season_day": 55,
+  "heat_as_of": "2026-12-01",
+  "heat_season_day": 62,
   "rain_pct_of_normal": 85,
   "rain_pct_of_season": 20,
   "rain_pct_of_season_normal": 23.6,
   "rain_percentile_vs_1991_2020": 30,
   "rain_rank_driest": 12,
   "n_seasons": 46,
-  "heat_days": 10.1,
-  "heat_days_normal": 5.4,
+  "heat_days": 11.1,
+  "heat_days_normal": 6.2,
   "heat_rank_hottest": 5,
   "compare": [
     {
       "season": "1997/98",
       "rain_pct_of_normal": 97,
-      "heat_days": 5.2
+      "heat_days": 5.4
     },
     {
       "season": "2015/16",
       "rain_pct_of_normal": 53,
-      "heat_days": 13.5
+      "heat_days": 16.1
     }
   ],
   "regions": [
@@ -43,10 +43,10 @@
       "n_seasons": 46,
       "rain_mm_2015": 45.9,
       "rain_mm_1997": 90.8,
-      "heat_days": 9.9,
-      "heat_days_normal": 5.4,
-      "heat_days_2015": 15.7,
-      "heat_rank_hottest": 10
+      "heat_days": 11.8,
+      "heat_days_normal": 6.2,
+      "heat_days_2015": 18.5,
+      "heat_rank_hottest": 7
     },
     {
       "region_id": "EHV",
@@ -64,10 +64,10 @@
       "n_seasons": 46,
       "rain_mm_2015": 101.6,
       "rain_mm_1997": 175.2,
-      "heat_days": 11.7,
-      "heat_days_normal": 5.4,
-      "heat_days_2015": 19.3,
-      "heat_rank_hottest": 4
+      "heat_days": 11.9,
+      "heat_days_normal": 6.2,
+      "heat_days_2015": 23.3,
+      "heat_rank_hottest": 6
     },
     {
       "region_id": "LPL",
@@ -85,10 +85,10 @@
       "n_seasons": 46,
       "rain_mm_2015": 90.1,
       "rain_mm_1997": 149.5,
-      "heat_days": 13.1,
-      "heat_days_normal": 5.5,
-      "heat_days_2015": 15.4,
-      "heat_rank_hottest": 3
+      "heat_days": 14.2,
+      "heat_days_normal": 6.1,
+      "heat_days_2015": 18.2,
+      "heat_rank_hottest": 4
     },
     {
       "region_id": "KZN",
@@ -106,9 +106,9 @@
       "n_seasons": 46,
       "rain_mm_2015": 79.1,
       "rain_mm_1997": 192.5,
-      "heat_days": 10.2,
-      "heat_days_normal": 5.5,
-      "heat_days_2015": 14.4,
+      "heat_days": 11.2,
+      "heat_days_normal": 6.3,
+      "heat_days_2015": 17.6,
       "heat_rank_hottest": 4
     },
     {
@@ -127,10 +127,10 @@
       "n_seasons": 46,
       "rain_mm_2015": 103.3,
       "rain_mm_1997": 165.8,
-      "heat_days": 6.5,
-      "heat_days_normal": 5.5,
-      "heat_days_2015": 7.1,
-      "heat_rank_hottest": 18
+      "heat_days": 7.6,
+      "heat_days_normal": 6.3,
+      "heat_days_2015": 8.4,
+      "heat_rank_hottest": 11
     },
     {
       "region_id": "WCP",
@@ -148,21 +148,21 @@
       "n_seasons": 46,
       "rain_mm_2015": 373.1,
       "rain_mm_1997": 365.2,
-      "heat_days": 9.4,
-      "heat_days_normal": 5.4,
-      "heat_days_2015": 9,
-      "heat_rank_hottest": 4
+      "heat_days": 10.2,
+      "heat_days_normal": 6.1,
+      "heat_days_2015": 10.6,
+      "heat_rank_hottest": 5
     }
   ],
-  "roni_latest": 1.97,
-  "roni_latest_season": "ASO 2026",
-  "roni_peak_so_far": 1.97,
-  "roni_rank_among_events": 6,
-  "roni_rank_tied": true,
+  "roni_latest": 2.15,
+  "roni_latest_season": "SON 2026",
+  "roni_peak_so_far": 2.15,
+  "roni_rank_among_events": 4,
+  "roni_rank_tied": false,
   "roni_n_events": 23,
   "dams_national_pct": 93.5,
   "dams_national_pct_last_year": 91.7,
   "dams_report_date": "2026-11-16",
   "dams_n": 227,
-  "lines": ["Summer rain since 1 Oct: 85% of normal (to 25 November 2026).", "Driest region: Limpopo & Lowveld, 61% of normal.", "Hot days so far: 10.1 vs a normal 5.4 (to 24 November 2026).", "Same date in 2015/16: 53% of normal rain, 13.5 hot days.", "El Nino index (RONI, ASO 2026): +1.97.", "Dams: 93.5% full (a year ago 91.7%).", "Western Cape winter 2026 (Apr-Sep) rain: 120% of normal."]
+  "lines": ["Summer rain since 1 Oct: 85% of normal (to 25 November 2026).", "Driest region: Limpopo & Lowveld, 61% of normal.", "Hot days so far: 11.1 vs a normal 6.2 (to 1 December 2026).", "Same date in 2015/16: 53% of normal rain, 16.1 hot days.", "El Nino index (RONI, SON 2026): +2.15.", "Dams: 93.5% full (a year ago 91.7%).", "Western Cape winter 2026 (Apr-Sep) rain: 120% of normal."]
 }
